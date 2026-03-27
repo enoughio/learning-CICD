@@ -1,0 +1,16 @@
+{
+  "name": "learning-cicd",
+  "version": "1.0.0",
+  "description": "this project is used to learn cicd using github actions",
+  "license": "ISC",
+  "author": "aniket",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1"
+  }
+}
